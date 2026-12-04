@@ -1,4 +1,4 @@
-import Mux from '@mux/mux-node';
+import Mux from '@mux/ts';
 
 const muxClient = new Mux({
   tokenId: process.env.MUX_TOKEN_ID,
